@@ -164,6 +164,10 @@
                 android:textSize="@dimen/ukuran_teks_judul_panel"
                 android:textStyle="bold" />
 
+            <CheckBox
+                android:id="@+id/cbHat"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_topi" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>
