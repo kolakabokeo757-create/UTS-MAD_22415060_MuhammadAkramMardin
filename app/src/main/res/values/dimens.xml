@@ -1,8 +1,14 @@
 <resources>
-    <dimen name="ukuran_foto_profil">64dp</dimen>
-    <dimen name="ukuran_teks_nama">18sp</dimen>
+    <!-- Ukuran foto profil -->
+    <dimen name="ukuran_foto_profil">56dp</dimen>
+
+    <!-- Ukuran teks -->
+    <dimen name="ukuran_teks_nama">16sp</dimen>
     <dimen name="ukuran_teks_nim">14sp</dimen>
     <dimen name="ukuran_teks_label">14sp</dimen>
+    <dimen name="ukuran_teks_judul_panel">16sp</dimen>
+
+    <!-- Jarak (margin / padding) -->
     <dimen name="jarak_kecil">8dp</dimen>
     <dimen name="jarak_sedang">16dp</dimen>
     <dimen name="tebal_garis">1dp</dimen>

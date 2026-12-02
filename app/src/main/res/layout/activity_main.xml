@@ -1,8 +1,169 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Root: LinearLayout horizontal. Kolom kiri = identitas + MrPotato, kolom kanan = panel CheckBox. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    tools:context=".MainActivity" />
+    android:background="@color/warna_latar"
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    android:padding="@dimen/jarak_sedang"
+    android:weightSum="10"
+    tools:context=".MainActivity">
+
+    <!-- Kolom kiri: identitas di paling atas, MrPotato di bawahnya -->
+    <LinearLayout
+        android:id="@+id/kolomKiri"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="6"
+        android:orientation="vertical">
+
+        <!-- Nested LinearLayout identitas: foto profil, nama, NIM -->
+        <LinearLayout
+            android:id="@+id/layoutIdentitas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/warna_latar_identitas"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/jarak_kecil">
+
+            <ImageView
+                android:id="@+id/imgProfil"
+                android:layout_width="@dimen/ukuran_foto_profil"
+                android:layout_height="@dimen/ukuran_foto_profil"
+                android:contentDescription="@string/desc_foto_profil"
+                android:scaleType="centerCrop"
+                android:src="@drawable/foto_profil" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/jarak_kecil"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNama"
+                    style="@style/TeksIdentitas"
+                    android:text="@string/nama_mahasiswa"
+                    android:textSize="@dimen/ukuran_teks_nama"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvNim"
+                    style="@style/TeksIdentitas"
+                    android:text="@string/nim_mahasiswa"
+                    android:textColor="@color/warna_teks_sekunder"
+                    android:textSize="@dimen/ukuran_teks_nim" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- FrameLayout MrPotato: urutan anak = urutan tumpukan (belakang -> depan) -->
+        <FrameLayout
+            android:id="@+id/frameMrPotato"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/jarak_kecil"
+            android:layout_weight="1">
+
+            <ImageView
+                android:id="@+id/imgBody"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_badan"
+                android:src="@drawable/body" />
+
+            <ImageView
+                android:id="@+id/imgArms"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_tangan"
+                android:src="@drawable/arms" />
+
+            <ImageView
+                android:id="@+id/imgEars"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_telinga"
+                android:src="@drawable/ears" />
+
+            <ImageView
+                android:id="@+id/imgShoes"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_sepatu"
+                android:src="@drawable/shoes" />
+
+            <ImageView
+                android:id="@+id/imgHat"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_topi"
+                android:src="@drawable/hat" />
+
+            <ImageView
+                android:id="@+id/imgEyes"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_mata"
+                android:src="@drawable/eyes" />
+
+            <ImageView
+                android:id="@+id/imgEyebrows"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_alis"
+                android:src="@drawable/eyebrows" />
+
+            <ImageView
+                android:id="@+id/imgGlasses"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_kacamata"
+                android:src="@drawable/glasses" />
+
+            <ImageView
+                android:id="@+id/imgNose"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_hidung"
+                android:src="@drawable/nose" />
+
+            <ImageView
+                android:id="@+id/imgMustache"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_kumis"
+                android:src="@drawable/mustache" />
+
+            <ImageView
+                android:id="@+id/imgMouth"
+                style="@style/GambarBagian"
+                android:contentDescription="@string/desc_mulut"
+                android:src="@drawable/mouth" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Kolom kanan: panel CheckBox (ScrollView agar tidak terpotong di lanskap) -->
+    <ScrollView
+        android:id="@+id/scrollPanel"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/jarak_kecil"
+        android:layout_weight="4"
+        android:background="@color/warna_latar_panel">
+
+        <LinearLayout
+            android:id="@+id/panelCheckBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/jarak_kecil">
+
+            <TextView
+                android:id="@+id/tvJudulPanel"
+                style="@style/TeksIdentitas"
+                android:layout_marginBottom="@dimen/jarak_kecil"
+                android:text="@string/judul_panel"
+                android:textColor="@color/warna_aksen"
+                android:textSize="@dimen/ukuran_teks_judul_panel"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

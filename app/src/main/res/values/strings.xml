@@ -1,7 +1,12 @@
 <resources>
     <string name="app_name">MrPotato</string>
+
+    <!-- Identitas mahasiswa -->
     <string name="nama_mahasiswa">MUHAMMAD AKRAM MARDIN</string>
-    <string name="nim_mahasiswa">22415060</string>
+    <string name="nim_mahasiswa">NIM: 22415060</string>
+
+    <!-- Label CheckBox bagian tubuh -->
+    <string name="judul_panel">Bagian Tubuh</string>
     <string name="label_tangan">Tangan</string>
     <string name="label_telinga">Telinga</string>
     <string name="label_mata">Mata</string>
@@ -12,8 +17,22 @@
     <string name="label_kumis">Kumis</string>
     <string name="label_hidung">Hidung</string>
     <string name="label_sepatu">Sepatu</string>
+
+    <!-- Pesan Toast -->
     <string name="toast_tampil">%1$s ditampilkan</string>
     <string name="toast_sembunyi">%1$s disembunyikan</string>
-    <string name="desc_foto_profil">Foto profil</string>
+
+    <!-- contentDescription (aksesibilitas) -->
+    <string name="desc_foto_profil">Foto profil Muhammad Akram Mardin</string>
     <string name="desc_badan">Badan MrPotato</string>
+    <string name="desc_tangan">Tangan MrPotato</string>
+    <string name="desc_telinga">Telinga MrPotato</string>
+    <string name="desc_mata">Mata MrPotato</string>
+    <string name="desc_alis">Alis MrPotato</string>
+    <string name="desc_kacamata">Kacamata MrPotato</string>
+    <string name="desc_topi">Topi MrPotato</string>
+    <string name="desc_mulut">Mulut MrPotato</string>
+    <string name="desc_kumis">Kumis MrPotato</string>
+    <string name="desc_hidung">Hidung MrPotato</string>
+    <string name="desc_sepatu">Sepatu MrPotato</string>
 </resources>

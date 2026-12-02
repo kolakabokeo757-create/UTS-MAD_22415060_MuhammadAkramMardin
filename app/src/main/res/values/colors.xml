@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="warna_teks">#FF000000</color>
+    <!-- Warna teks dan latar utama -->
+    <color name="warna_teks">#FF212121</color>
+    <color name="warna_teks_sekunder">#FF5F6368</color>
     <color name="warna_latar">#FFFFFFFF</color>
     <color name="warna_garis">#FFBDBDBD</color>
+
+    <!-- Warna aksen tema aplikasi -->
+    <color name="warna_aksen">#FF1565C0</color>
+    <color name="warna_latar_identitas">#FFE3F2FD</color>
+    <color name="warna_latar_panel">#FFF5F5F5</color>
+    <color name="warna_teks_tombol">#FFFFFFFF</color>
 </resources>
