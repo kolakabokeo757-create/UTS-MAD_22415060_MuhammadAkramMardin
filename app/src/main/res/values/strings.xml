@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">MrPotato</string>
+    <string name="nama_mahasiswa">MUHAMMAD AKRAM MARDIN</string>
+    <string name="nim_mahasiswa">22415060</string>
+    <string name="label_tangan">Tangan</string>
+    <string name="label_telinga">Telinga</string>
+    <string name="label_mata">Mata</string>
+    <string name="label_alis">Alis</string>
+    <string name="label_kacamata">Kacamata</string>
+    <string name="label_topi">Topi</string>
+    <string name="label_mulut">Mulut</string>
+    <string name="label_kumis">Kumis</string>
+    <string name="label_hidung">Hidung</string>
+    <string name="label_sepatu">Sepatu</string>
+    <string name="toast_tampil">%1$s ditampilkan</string>
+    <string name="toast_sembunyi">%1$s disembunyikan</string>
+    <string name="desc_foto_profil">Foto profil</string>
+    <string name="desc_badan">Badan MrPotato</string>
 </resources>

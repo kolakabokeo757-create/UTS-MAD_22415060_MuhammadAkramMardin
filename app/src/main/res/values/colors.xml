@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="warna_teks">#FF000000</color>
+    <color name="warna_latar">#FFFFFFFF</color>
+    <color name="warna_garis">#FFBDBDBD</color>
+</resources>
