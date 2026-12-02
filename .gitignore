@@ -1,0 +1,21 @@
+# Gradle / build output
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+.idea/
+*.iml
+
+# Local config
+local.properties
+
+# OS junk
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Claude Code (pengaturan lokal)
+.claude/
