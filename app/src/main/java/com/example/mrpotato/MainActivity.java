@@ -3,6 +3,7 @@ package com.example.mrpotato;
 import android.os.Bundle;
 import android.util.Log;
 import android.view.View;
+import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.ImageView;
 import android.widget.Toast;
@@ -13,6 +14,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Activity tunggal aplikasi MrPotato.
@@ -34,10 +38,14 @@ public class MainActivity extends AppCompatActivity {
     private Toast toastTerakhir;
 
     /**
-     * Bernilai true saat status CheckBox dipulihkan sistem (misalnya setelah rotasi)
-     * sehingga perubahan tersebut tidak memunculkan Toast.
+     * Bernilai true saat status CheckBox diubah secara massal: dipulihkan sistem
+     * (misalnya setelah rotasi) atau lewat tombol Tampilkan/Sembunyikan Semua,
+     * sehingga perubahan per CheckBox tidak memunculkan Toast satu per satu.
      */
     private boolean tanpaToast = false;
+
+    /** Seluruh CheckBox bagian tubuh, dipakai oleh tombol aksi massal. */
+    private final List<CheckBox> daftarCheckBox = new ArrayList<>();
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -59,6 +67,31 @@ public class MainActivity extends AppCompatActivity {
         bindToggle(findViewById(R.id.cbMustache), findViewById(R.id.imgMustache), R.string.label_kumis);
         bindToggle(findViewById(R.id.cbNose), findViewById(R.id.imgNose), R.string.label_hidung);
         bindToggle(findViewById(R.id.cbShoes), findViewById(R.id.imgShoes), R.string.label_sepatu);
+
+        // Bonus: tombol aksi massal
+        Button btnTampilSemua = findViewById(R.id.btnTampilSemua);
+        Button btnSembunyiSemua = findViewById(R.id.btnSembunyiSemua);
+        btnTampilSemua.setOnClickListener(v -> aturSemua(true));
+        btnSembunyiSemua.setOnClickListener(v -> aturSemua(false));
+    }
+
+    /**
+     * Mencentang atau menghapus centang seluruh CheckBox sekaligus. Listener tiap
+     * CheckBox tetap berjalan sehingga gambar dan Log.d selalu sinkron dengan
+     * status CheckBox; Toast diringkas menjadi satu pesan.
+     *
+     * @param tampil true untuk menampilkan semua bagian, false untuk menyembunyikan
+     */
+    private void aturSemua(boolean tampil) {
+        tanpaToast = true;
+        for (CheckBox checkBox : daftarCheckBox) {
+            checkBox.setChecked(tampil);
+        }
+        tanpaToast = false;
+
+        String pesan = getString(tampil ? R.string.toast_tampil_semua : R.string.toast_sembunyi_semua);
+        Log.d(TAG, "Tombol aksi massal: " + pesan);
+        tampilkanToast(pesan);
     }
 
     /**
@@ -70,6 +103,8 @@ public class MainActivity extends AppCompatActivity {
      * @param labelRes  resource nama bagian tubuh untuk teks Toast dan Log
      */
     private void bindToggle(CheckBox checkBox, ImageView imageView, @StringRes int labelRes) {
+        daftarCheckBox.add(checkBox);
+
         // Samakan visibilitas awal dengan status CheckBox (semua tercentang saat dibuka)
         aturVisibilitas(imageView, checkBox.isChecked());
 

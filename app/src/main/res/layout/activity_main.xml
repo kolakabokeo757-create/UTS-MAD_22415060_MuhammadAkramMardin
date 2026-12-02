@@ -214,6 +214,17 @@
                 android:id="@+id/cbShoes"
                 style="@style/CheckBoxBagian"
                 android:text="@string/label_sepatu" />
+
+            <!-- Bonus: tombol aksi massal yang menyinkronkan semua CheckBox -->
+            <Button
+                android:id="@+id/btnTampilSemua"
+                style="@style/TombolAksi"
+                android:text="@string/tombol_tampil_semua" />
+
+            <Button
+                android:id="@+id/btnSembunyiSemua"
+                style="@style/TombolAksi"
+                android:text="@string/tombol_sembunyi_semua" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

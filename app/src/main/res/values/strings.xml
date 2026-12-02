@@ -18,9 +18,15 @@
     <string name="label_hidung">Hidung</string>
     <string name="label_sepatu">Sepatu</string>
 
+    <!-- Tombol bonus -->
+    <string name="tombol_tampil_semua">Tampilkan Semua</string>
+    <string name="tombol_sembunyi_semua">Sembunyikan Semua</string>
+
     <!-- Pesan Toast -->
     <string name="toast_tampil">%1$s ditampilkan</string>
     <string name="toast_sembunyi">%1$s disembunyikan</string>
+    <string name="toast_tampil_semua">Semua bagian ditampilkan</string>
+    <string name="toast_sembunyi_semua">Semua bagian disembunyikan</string>
 
     <!-- contentDescription (aksesibilitas) -->
     <string name="desc_foto_profil">Foto profil Muhammad Akram Mardin</string>

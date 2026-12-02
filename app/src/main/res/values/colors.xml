@@ -4,7 +4,6 @@
     <color name="warna_teks">#FF212121</color>
     <color name="warna_teks_sekunder">#FF5F6368</color>
     <color name="warna_latar">#FFFFFFFF</color>
-    <color name="warna_garis">#FFBDBDBD</color>
 
     <!-- Warna aksen tema aplikasi -->
     <color name="warna_aksen">#FF1565C0</color>

@@ -11,5 +11,5 @@
     <!-- Jarak (margin / padding) -->
     <dimen name="jarak_kecil">8dp</dimen>
     <dimen name="jarak_sedang">16dp</dimen>
-    <dimen name="tebal_garis">1dp</dimen>
+    <dimen name="ukuran_teks_tombol">13sp</dimen>
 </resources>
