@@ -1,11 +1,11 @@
 <resources>
     <string name="app_name">MrPotato</string>
 
-    <!-- Identitas mahasiswa -->
+    <!-- Identitas mahasiwa -->
     <string name="nama_mahasiswa">MUHAMMAD AKRAM MARDIN</string>
     <string name="nim_mahasiswa">NIM: 22415060</string>
 
-    <!-- Label CheckBox bagian tubuh -->
+    <!-- Label CeckBox bagian tubuh -->
     <string name="judul_panel">Bagian Tubuh</string>
     <string name="label_tangan">Tangan</string>
     <string name="label_telinga">Telinga</string>
@@ -18,7 +18,7 @@
     <string name="label_hidung">Hidung</string>
     <string name="label_sepatu">Sepatu</string>
 
-    <!-- Tombol bonus -->
+    <!-- Tomblo bonus -->
     <string name="tombol_tampil_semua">Tampilkan Semua</string>
     <string name="tombol_sembunyi_semua">Sembunyikan Semua</string>
 
@@ -28,7 +28,7 @@
     <string name="toast_tampil_semua">Semua bagian ditampilkan</string>
     <string name="toast_sembunyi_semua">Semua bagian disembunyikan</string>
 
-    <!-- contentDescription (aksesibilitas) -->
+    <!-- aksesibilitas -->
     <string name="desc_foto_profil">Foto profil Muhammad Akram Mardin</string>
     <string name="desc_badan">Badan MrPotato</string>
     <string name="desc_tangan">Tangan MrPotato</string>

@@ -1,7 +1,8 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
     <style name="Base.Theme.MrPotato" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <!-- Latar aplikasi selalu terang, jadi warna aksen sama dengan tema terang -->
+        <item name="colorPrimary">@color/warna_aksen</item>
+        <item name="colorOnPrimary">@color/warna_teks_tombol</item>
     </style>
 </resources>

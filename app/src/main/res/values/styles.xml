@@ -6,7 +6,6 @@
         <item name="android:checked">true</item>
         <item name="android:textSize">@dimen/ukuran_teks_label</item>
         <item name="android:textColor">@color/warna_teks</item>
-        <item name="android:buttonTint">@color/warna_aksen</item>
         <item name="android:paddingStart">@dimen/jarak_kecil</item>
         <item name="android:paddingEnd">@dimen/jarak_kecil</item>
     </style>
