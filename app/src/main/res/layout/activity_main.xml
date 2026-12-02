@@ -164,10 +164,56 @@
                 android:textSize="@dimen/ukuran_teks_judul_panel"
                 android:textStyle="bold" />
 
+            <!-- 10 CheckBox bagian tubuh, semua tercentang di awal (lihat style CheckBoxBagian) -->
+            <CheckBox
+                android:id="@+id/cbArms"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_tangan" />
+
+            <CheckBox
+                android:id="@+id/cbEars"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_telinga" />
+
+            <CheckBox
+                android:id="@+id/cbEyes"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_mata" />
+
+            <CheckBox
+                android:id="@+id/cbEyebrows"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_alis" />
+
+            <CheckBox
+                android:id="@+id/cbGlasses"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_kacamata" />
+
             <CheckBox
                 android:id="@+id/cbHat"
                 style="@style/CheckBoxBagian"
                 android:text="@string/label_topi" />
+
+            <CheckBox
+                android:id="@+id/cbMouth"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_mulut" />
+
+            <CheckBox
+                android:id="@+id/cbMustache"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_kumis" />
+
+            <CheckBox
+                android:id="@+id/cbNose"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_hidung" />
+
+            <CheckBox
+                android:id="@+id/cbShoes"
+                style="@style/CheckBoxBagian"
+                android:text="@string/label_sepatu" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>
